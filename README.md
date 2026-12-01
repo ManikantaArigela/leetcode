@@ -109,6 +109,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/ManikantaArigela/leetcode/tree/master/0191-number-of-1-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ManikantaArigela/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Math
 |  |
@@ -144,4 +145,8 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/ManikantaArigela/leetcode/tree/master/0125-valid-palindrome) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/ManikantaArigela/leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
