@@ -132,6 +132,7 @@
 | ------- |
 | [0383-ransom-note](https://github.com/ManikantaArigela/leetcode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/ManikantaArigela/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1603-design-parking-system](https://github.com/ManikantaArigela/leetcode/tree/master/1603-design-parking-system) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -150,4 +151,12 @@
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/ManikantaArigela/leetcode/tree/master/0191-number-of-1-bits) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/ManikantaArigela/leetcode/tree/master/1603-design-parking-system) |
+## Simulation
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/ManikantaArigela/leetcode/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
